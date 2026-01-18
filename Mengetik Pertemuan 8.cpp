@@ -1,6 +1,6 @@
 #include <iostream>
 #include <fstream>
-using namespacestd;
+usingnamespace std;
 int main()
 {
 	ofstream myfile;

@@ -1,6 +1,6 @@
 #include<iostream>
 #include<fstream>
-using namspace std;
+using namespace std;
 int main()
 {
 	ifstream myfile;
@@ -23,6 +23,6 @@ int main()
 	}
 	getchar();
 	return 0;
-	}
+	};
 	
 }
